@@ -30,12 +30,12 @@
 
 | Project | Version | Description |
 | :------ | :------ | :---------- |
+| **[Mercury](https://github.com/jxoesneon/Mercury)** | `v1.0.0` | Mercury Launcher v1.0.0 |
 | **[IPFS](https://github.com/jxoesneon/IPFS)** | `v2.0.0` | v2.0.0 |
 | **[ogma](https://github.com/jxoesneon/ogma)** | `v1.0.0` | Ogma (ogma-rs) v1.0.0 — 30-D Human Writing Shape Engine |
 | **[martensite](https://github.com/jxoesneon/martensite)** | `v0.22.0` | v0.22.0 |
 | **[Ciel](https://github.com/jxoesneon/Ciel)** | `v1.3.0` | Ciel v1.3.0 |
 | **[hyprCRD](https://github.com/jxoesneon/hyprCRD)** | `v1.0.0` | v1.0.0 |
-| **[tycho](https://github.com/jxoesneon/tycho)** | `v0.3.0` | v0.3.0 |
 
 <!-- END LATEST_RELEASES -->
 
@@ -107,10 +107,11 @@ I'm focused on delivering a high-quality **IPFS** ecosystem for Dart/Flutter on 
 ## 📚 Public Repositories
 <!-- BEGIN PUBLIC_REPOS -->
 
-Public repositories: **71**
+Public repositories: **72**
 
 | Repo | Description | Lang | Stars | Updated |
 | :--- | :---------- | :--- | ----: | :------ |
+| [Mercury](https://github.com/jxoesneon/Mercury) | Mercury — Ultra-fluid, local-first Android launcher with ergonomic wave navigation, universal offline search, foldable dual-layouts, and an Apache-2.0 plugin SDK. | Kotlin | 0 | 2026-12-21 |
 | [FerroTeX](https://github.com/jxoesneon/FerroTeX) | FerroTeX: research-driven LaTeX language platform + TeX build observability (docs/spec-first). | Rust | 4 | 2026-11-24 |
 | [hyprCRD](https://github.com/jxoesneon/hyprCRD) | Native Wayland & PipeWire Host for Google Chrome Remote Desktop on Hyprland | Python | 4 | 2026-11-16 |
 | [silverwave](https://github.com/jxoesneon/silverwave) | Pure-Rust live-coding pattern, synthesis, CLAP/VST3 DAW plugin, and MCP co-performance engine (1:1+ Strudel & TidalCycles parity) | Rust | 0 | 2026-11-15 |
