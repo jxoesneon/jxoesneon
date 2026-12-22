@@ -111,9 +111,9 @@ Public repositories: **72**
 
 | Repo | Description | Lang | Stars | Updated |
 | :--- | :---------- | :--- | ----: | :------ |
+| [hyprCRD](https://github.com/jxoesneon/hyprCRD) | Native Wayland & PipeWire Host for Google Chrome Remote Desktop on Hyprland | Python | 3 | 2026-12-22 |
 | [Mercury](https://github.com/jxoesneon/Mercury) | Mercury — Ultra-fluid, local-first Android launcher with ergonomic wave navigation, universal offline search, foldable dual-layouts, and an Apache-2.0 plugin SDK. | Kotlin | 0 | 2026-12-21 |
 | [FerroTeX](https://github.com/jxoesneon/FerroTeX) | FerroTeX: research-driven LaTeX language platform + TeX build observability (docs/spec-first). | Rust | 4 | 2026-11-24 |
-| [hyprCRD](https://github.com/jxoesneon/hyprCRD) | Native Wayland & PipeWire Host for Google Chrome Remote Desktop on Hyprland | Python | 4 | 2026-11-16 |
 | [silverwave](https://github.com/jxoesneon/silverwave) | Pure-Rust live-coding pattern, synthesis, CLAP/VST3 DAW plugin, and MCP co-performance engine (1:1+ Strudel & TidalCycles parity) | Rust | 0 | 2026-11-15 |
 | [jxoesneon](https://github.com/jxoesneon/jxoesneon) | Personal profile for Jose Eduardo Rojas Jimenez | Python | 1 | 2026-11-12 |
 | [oxidelink](https://github.com/jxoesneon/oxidelink) | Nintendo Switch controller remapping for Windows — Tauri 2 + Vite + ViGEmBus + HidHide + gyro mouse + flick stick + amiibo + macros | Rust | 1 | 2026-11-08 |
