@@ -30,12 +30,12 @@
 
 | Project | Version | Description |
 | :------ | :------ | :---------- |
-| **[Mercury](https://github.com/jxoesneon/Mercury)** | `v1.0.0` | Mercury Launcher v1.0.0 |
-| **[IPFS](https://github.com/jxoesneon/IPFS)** | `v2.0.0` | v2.0.0 |
-| **[ogma](https://github.com/jxoesneon/ogma)** | `v1.0.0` | Ogma (ogma-rs) v1.0.0 — 30-D Human Writing Shape Engine |
-| **[martensite](https://github.com/jxoesneon/martensite)** | `v0.22.0` | v0.22.0 |
-| **[Ciel](https://github.com/jxoesneon/Ciel)** | `v1.3.0` | Ciel v1.3.0 |
-| **[hyprCRD](https://github.com/jxoesneon/hyprCRD)** | `v1.0.0` | v1.0.0 |
+| **[martensite](https://github.com/jxoesneon/martensite)** | `v0.23.0` | v0.23.0 |
+| **[UltraWin-MCP](https://github.com/jxoesneon/UltraWin-MCP)** | `v0.2.0` | UltraWin MCP v0.2.0 |
+| **[oxidelink](https://github.com/jxoesneon/oxidelink)** | `v0.2.12` | OxideLink v0.2.12 |
+| **[SeedSphere](https://github.com/jxoesneon/SeedSphere)** | `v2.3.27` | v2.3.27 |
+| **[mempalace-rs](https://github.com/jxoesneon/mempalace-rs)** | `v0.6.0` | Release v0.6.0: rmcp 3.10 MCP Server Migration, rustls 0.23.46, and crates.io Publish Fix |
+| **[ultranix-mcp](https://github.com/jxoesneon/ultranix-mcp)** | `v1.4.1` | v1.4.1 |
 
 <!-- END LATEST_RELEASES -->
 
@@ -107,10 +107,11 @@ I'm focused on delivering a high-quality **IPFS** ecosystem for Dart/Flutter on 
 ## 📚 Public Repositories
 <!-- BEGIN PUBLIC_REPOS -->
 
-Public repositories: **72**
+Public repositories: **73**
 
 | Repo | Description | Lang | Stars | Updated |
 | :--- | :---------- | :--- | ----: | :------ |
+| [holo-core-visualizer](https://github.com/jxoesneon/holo-core-visualizer) | 3D Holographic Core Audio Visualizer for Wallpaper Engine — HDR Kawase Bloom, real-time planar reflections, 7 remappable elements, Media Integration, LibreHardwareMonitor support, and Sculta PBR CAD models. | JavaScript | 0 | 2026-12-26 |
 | [ultranix-mcp](https://github.com/jxoesneon/ultranix-mcp) | Rust MCP server for Linux desktop automation — Wayland/Hyprland-first, UltraWin skeleton, UltraMac surface | Rust | 2 | 2026-12-24 |
 | [hyprCRD](https://github.com/jxoesneon/hyprCRD) | Native Wayland & PipeWire Host for Google Chrome Remote Desktop on Hyprland | Python | 3 | 2026-12-22 |
 | [Mercury](https://github.com/jxoesneon/Mercury) | Mercury — Ultra-fluid, local-first Android launcher with ergonomic wave navigation, universal offline search, foldable dual-layouts, and an Apache-2.0 plugin SDK. | Kotlin | 0 | 2026-12-21 |
